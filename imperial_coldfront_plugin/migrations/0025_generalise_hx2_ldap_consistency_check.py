@@ -11,13 +11,13 @@ def update_consistency_check(apps, schema_editor):
         name="HX2 LDAP consistency check",
         func="imperial_coldfront_plugin.tasks.check_hx_ldap_consistency",
         schedule_type="D",
-        args=["hx2"],
+        args="'hx2'",
     )
     Schedule.objects.update_or_create(
         name="HX3 LDAP consistency check",
         func="imperial_coldfront_plugin.tasks.check_hx_ldap_consistency",
         schedule_type="D",
-        args=["hx3"],
+        args="'hx3'",
     )
 
 class Migration(migrations.Migration):
