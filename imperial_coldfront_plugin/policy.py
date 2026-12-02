@@ -49,7 +49,15 @@ PI_DISALLOWED_DEPARTMENTS = [
     "Residential Services",
     "Estates Division",
 ]
-PI_ALLOWED_TITLES = ["Fellow", "Lecturer", "Chair", "Professor", "Reader", "Director"]
+PI_ALLOWED_TITLES = [
+    "Fellow",
+    "Lecturer",
+    "Chair",
+    "Professor",
+    "Reader",
+    "Director",
+    "Head of",
+]
 PI_DISALLOWED_TITLE_QUALIFIERS = ["Visiting", "Emeritus", "Honorary"]
 HPC_ACCESS_DISALLOWED_DEPARTMENTS = [
     "Registry",
