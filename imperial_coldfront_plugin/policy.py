@@ -57,6 +57,7 @@ PI_ALLOWED_TITLES = [
     "Reader",
     "Director",
     "Head of",
+    "Dean of",
 ]
 PI_DISALLOWED_TITLE_QUALIFIERS = ["Visiting", "Emeritus", "Honorary"]
 HPC_ACCESS_DISALLOWED_DEPARTMENTS = [
